@@ -17,7 +17,7 @@ NanoSSM uses a Mamba2-based encoder for read-level feature extraction and employ
 **Requirements**: Python 3.10, CUDA 11.8, [f5c](https://github.com/hasindu2008/f5c)
 
 ```bash
-git clone https://github.com/Sheng-T/NanoSSM.git
+git clone <repository-url>
 cd NanoSSM
 ```
 
