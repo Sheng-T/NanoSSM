@@ -1,23 +1,6 @@
 training:
-  accelerator: gpu
-  device:
-  - 0
-  no_amp: false
-  freeze: false
-  benchmark: false
-  path: /home/user/test/
-  batch_size: 200
-  epochs: 10
-  seed: 47
-  save_every_epoch: 1
-  patience: 5
-  check_val_every_n_epoch: 1
-  accumulate_grad_batches: 1
-  log_every_n_step: 500
-  type: site
   learning_rate: 0.0001
   wd: 0.01
-  num_workers: 8
   num_mamba_layers: 4
   hidden_dim: null
   features: 256
@@ -26,12 +9,4 @@ training:
   kmer: 5
   signal_dim: 64
   sequence_dim: 5
-  feature_dim: 5
   dropout: 0.2
-  save_dir: /home/user/project/nanossm/result/m6a/
-  model: /home/user/project/nanossm/result/m6a/model.ckpt
-  norm_path: /home/user/project/nanossm/data/m6a/norm/
-  resume: false
-  train_max_reads: 256
-  infer_max_reads: 512
-  read_loss_weight: 0.0
